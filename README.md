@@ -9,7 +9,9 @@ Uma API RESTful para gerenciamento, execução e armazenamento de histórico de 
 - **Java 17 / Spring Boot 3** (REST API, Spring Data JPA)
 - **PostgreSQL** (Banco de dados relacional)
 - **Docker & Docker Compose** (Containerização do ambiente)
+- **Swagger / OpenAPI 3** (documentação e testes)
 - **Jackson** (Processamento e parse de JSON)
+- **Maven** (build)
 
 ---
 
